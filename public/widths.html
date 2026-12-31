@@ -1,0 +1,6 @@
+<!doctype html><meta name="robots" content="noindex"><title>Width check</title><body style="margin:0;background:#888;display:flex;gap:16px;align-items:flex-start"><script>
+const q=new URLSearchParams(location.search),p=q.get('p')||'/',ws=(q.get('w')||'390').split(','),h=q.get('h')||'940',ys=(q.get('y')||'0').split(',');
+const out=[];ws.forEach(w=>ys.forEach(y=>{const f=document.createElement('iframe');f.src=p;f.style.cssText=`width:${w}px;height:${h}px;border:0;background:#fff;flex:none`;f.onload=()=>setTimeout(()=>{const d=f.contentDocument;d.documentElement.style.scrollBehavior='auto';f.contentWindow.scrollTo(0,+y);
+const bad=[...d.querySelectorAll('main *,nav *')].filter(e=>e.getBoundingClientRect().right>+w+1).slice(0,5).map(e=>e.tagName+'.'+String(e.className).slice(0,40));
+document.title+=` [${w}: height ${d.documentElement.scrollHeight} scrollW ${d.documentElement.scrollWidth} over ${bad.join('|')||'none'}]`},800);document.body.append(f)}));
+</script>
