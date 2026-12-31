@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { ChevronDown, FlaskConical, Globe, HeartHandshake } from "lucide-react";
 import PhotoHero from "@/components/sections/PhotoHero";
-import YearEndLine from "@/components/sections/YearEndLine";
 import { STRIPE_DONATION_URL } from "@/lib/constants";
 import { LEVELS } from "@/lib/giving";
 
@@ -58,7 +57,6 @@ function PageHero() {
       <p className="mt-6 text-lg leading-relaxed text-slate md:text-xl">
         Every gift advances neurotherapy research and expands access to care.
       </p>
-      <YearEndLine />
       <div className="mt-8">
         <GiveButton />
         <p className="mt-4 max-w-md text-sm leading-relaxed text-slate">
