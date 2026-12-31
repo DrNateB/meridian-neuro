@@ -3,11 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import FadeInUp from "@/components/sections/FadeInUp";
 import PosterLightbox from "@/components/sections/PosterLightbox";
+import { DONATE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Global Initiatives | Meridian Neuro Foundation",
   description:
-    "The Meridian Foundation for Neurotherapy brings neurotherapy education, training, and research expertise into dialogue with academic and healthcare partners worldwide. Inaugural visiting-scholar engagement at USIU-Africa, Nairobi, May 2026.",
+    "The Meridian Foundation for Neurotherapy brings neurotherapy education, training, and research expertise into dialogue with academic and healthcare partners worldwide. Our first initiative: a visiting-scholar week in Nairobi in May 2026, and a first clinician training cohort in Kenya that fall.",
 };
 
 function PageHeader() {
@@ -40,7 +41,7 @@ function KenyaInitiative() {
           East Africa &middot; Nairobi, Kenya
         </p>
         <h2 className="mb-6 text-3xl font-bold text-navy md:text-4xl">
-          Visiting Scholar Engagement at USIU-Africa
+          A week in Nairobi, and a first clinician training cohort
         </h2>
 
         <div className="mb-10">
@@ -54,26 +55,32 @@ function KenyaInitiative() {
           />
         </div>
 
+        <h3 className="mb-4 text-xl font-bold text-navy md:text-2xl">
+          May 2026: the visit
+        </h3>
         <div className="space-y-5">
           <p className="text-base leading-relaxed text-slate">
-            In May 2026, the School of Humanities and Social Sciences at
-            United States International University&ndash;Africa (USIU-Africa),
-            through its Department of Psychology, will host Dr. Nathan Brown,
-            Meridian&rsquo;s founding Chair, as a visiting scholar. USIU-Africa
-            is one of East Africa&rsquo;s leading private universities, with
-            accredited programs in psychology, counseling, and behavioral
-            health.
+            In May 2026, the Department of Psychology at United States
+            International University&ndash;Africa (USIU-Africa) hosted Dr.
+            Nathan Brown, Meridian&rsquo;s founding Chair, as a visiting
+            scholar. It was Meridian&rsquo;s first international engagement.
+            USIU-Africa is one of East Africa&rsquo;s leading private
+            universities, with accredited programs in psychology, counseling,
+            and behavioral health.
           </p>
           <p className="text-base leading-relaxed text-slate">
-            USIU&rsquo;s invitation to Dr. Brown frames this visit to Nairobi
-            as the platform from which a deeper global collaboration may
-            emerge, focused on research and evidence-based mental health
-            neuro-based care, with the eventual aim of expanding neurotherapy
-            training to practitioners across Kenya and the wider region.
-            Neurotherapy is a new specialization here, and the host institution
-            describes the training as filling a gap where conventional
-            pharmaceutical and traditional therapeutic options are too often
-            limited and inaccessible to much of the population.
+            A nationwide transport strike closed the roads as the week began,
+            so the public workshops moved to Zoom. More than 180 people signed
+            in on the first day, and more on the second. When the roads opened
+            later that week, Dr. Brown met with faculty and university
+            leadership on campus.
+          </p>
+          <p className="text-base leading-relaxed text-slate">
+            The university&rsquo;s invitation framed the visit as a platform
+            from which a deeper global collaboration might emerge, focused on
+            research and evidence-based, brain-based mental health care, with
+            the eventual aim of expanding neurotherapy training to
+            practitioners across Kenya and the wider region.
           </p>
         </div>
 
@@ -110,13 +117,13 @@ function KenyaInitiative() {
 
         <div className="mt-16">
           <h3 className="mb-2 text-xl font-bold text-navy md:text-2xl">
-            Public workshops during the visit
+            The public workshops
           </h3>
           <p className="mb-8 text-base leading-relaxed text-slate">
-            The Department of Psychology is hosting two open workshops with
+            The Department of Psychology hosted two days of open workshops with
             Dr. Brown on neurotherapy and emerging brain-based approaches to
-            mental health, held at the Rooftop Lounge, School of Humanities
-            and Social Sciences.
+            mental health. These posters were made before the workshops moved
+            online.
           </p>
           <div className="grid gap-6 md:grid-cols-2">
             <figure>
@@ -128,8 +135,7 @@ function KenyaInitiative() {
                 <span className="font-semibold text-navy">
                   Monday, May 18, 2026
                 </span>{" "}
-                &middot; Undergraduate students &middot; Two sessions
-                (11:00&nbsp;AM and 2:00&nbsp;PM).
+                &middot; For undergraduate students
               </figcaption>
             </figure>
             <figure>
@@ -141,8 +147,7 @@ function KenyaInitiative() {
                 <span className="font-semibold text-navy">
                   Tuesday, May 19, 2026
                 </span>{" "}
-                &middot; Faculty, graduate &amp; doctoral students &middot;
-                Three sessions (9:00&nbsp;AM, 12:30&nbsp;PM, 3:00&nbsp;PM).
+                &middot; For faculty, graduate, and doctoral students
               </figcaption>
             </figure>
           </div>
@@ -152,27 +157,74 @@ function KenyaInitiative() {
           </p>
         </div>
 
-        <p className="mt-12 text-base leading-relaxed text-slate">
-          To learn more about this visit, follow{" "}
-          <a
-            href="https://www.linkedin.com/company/meridian-neuro-foundation"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-teal underline-offset-4 transition-colors hover:text-teal-light hover:underline"
+        <div className="mt-16">
+          <h3 className="mb-4 text-xl font-bold text-navy md:text-2xl">
+            Fall 2026: the first clinician training cohort
+          </h3>
+          <div className="space-y-5">
+            <p className="text-base leading-relaxed text-slate">
+              In the fall of 2026, five people in Kenya took part in the first
+              clinician training cohort: three from USIU-Africa and two from
+              the Pumua Meditation Centre in Nairobi. Meridian sponsored the
+              cohort, which allowed the training to be offered for free.
+            </p>
+            <p className="text-base leading-relaxed text-slate">
+              It began in October with an orientation. The group worked through
+              about twenty hours of video on their own time, alongside group
+              mentoring sessions by Zoom with Dr. Brown and his colleague Aya
+              Abdelhalim. This was an introductory course, and a step toward a
+              larger aim: a sustainable pathway by which clinicians in East
+              Africa can become neurotherapists.
+            </p>
+          </div>
+        </div>
+
+        <div className="mt-16">
+          <h3 className="mb-4 text-xl font-bold text-navy md:text-2xl">
+            What comes next
+          </h3>
+          <p className="text-base leading-relaxed text-slate">
+            The next step is advanced mentoring, and we are working out what
+            that could look like for those in the first cohort who want to
+            continue. Our hope is to sponsor more cohorts in Africa as funding
+            allows, and to bring the model to other regions in need.
+          </p>
+          <Link
+            href={DONATE_URL}
+            className="mt-4 inline-block py-2 text-sm font-semibold text-teal transition-colors hover:text-teal-light"
           >
-            Meridian Neuro on LinkedIn
-          </a>
-          , or Dr. Brown&rsquo;s{" "}
-          <a
-            href="https://nathanbrownphd.substack.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-teal underline-offset-4 transition-colors hover:text-teal-light hover:underline"
+            Support this work &rarr;
+          </Link>
+        </div>
+
+        <div className="mt-16 rounded-2xl border border-slate/10 border-t-4 border-t-teal bg-cloud p-8">
+          <h3 className="mb-2 text-xl font-bold text-navy md:text-2xl">
+            Dispatches from Kenya
+          </h3>
+          <p className="text-base leading-relaxed text-slate">
+            Dr. Brown and Dr. Mercy Wawira wrote about the visit, and Dr. Brown
+            about the first cohort, in Headstrong, his publication on Substack.
+            We have put the posts in order, from the plan to the first cohort.
+          </p>
+          <Link
+            href="/dispatches"
+            className="mt-4 inline-block py-2 text-sm font-semibold text-teal transition-colors hover:text-teal-light"
           >
-            Headstrong publication on Substack
-          </a>
-          .
-        </p>
+            Read the dispatches, in order &rarr;
+          </Link>
+          <p className="mt-4 text-sm text-slate">
+            For news of the work, follow{" "}
+            <a
+              href="https://www.linkedin.com/company/meridian-neuro-foundation"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-teal underline-offset-4 transition-colors hover:text-teal-light hover:underline"
+            >
+              Meridian Neuro on LinkedIn
+            </a>
+            .
+          </p>
+        </div>
       </FadeInUp>
     </section>
   );

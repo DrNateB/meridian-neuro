@@ -229,20 +229,29 @@ function FirstInitiativeCallout() {
           Neurotherapy, rooted in Nairobi.
         </h2>
         <p className="text-base leading-relaxed text-slate">
-          In May 2026, Meridian Neuro Foundation conducts its inaugural
-          international program visit to Nairobi, Kenya&nbsp;&mdash; bringing
-          neurotherapy education and clinical training to students and
-          practitioners at United States International University&ndash;Africa.
-          The visit marks the beginning of a formal academic partnership,
-          grounded in a shared conviction that the power and promise of
-          neurotherapy belongs to the mental health community worldwide.
+          In May 2026, Meridian made its first international program visit, to
+          Nairobi, Kenya, where Dr. Nathan Brown was a visiting scholar at
+          United States International University&ndash;Africa. More than 180
+          people signed in for the first day of public workshops. That fall,
+          five people in Kenya took part in the first clinician training
+          cohort, sponsored by Meridian. Both grew from a conviction that the
+          power and promise of neurotherapy belongs to the mental health
+          community worldwide.
         </p>
-        <Link
-          href="/initiatives"
-          className="mt-6 inline-block text-sm font-semibold text-teal transition-colors hover:text-teal-light"
-        >
-          Learn about the partnership &rarr;
-        </Link>
+        <div className="mt-6 flex flex-col items-start gap-3 sm:flex-row sm:gap-8">
+          <Link
+            href="/initiatives"
+            className="inline-block py-1 text-sm font-semibold text-teal transition-colors hover:text-teal-light"
+          >
+            Read about our work in Kenya &rarr;
+          </Link>
+          <Link
+            href="/dispatches"
+            className="inline-block py-1 text-sm font-semibold text-teal transition-colors hover:text-teal-light"
+          >
+            Read the dispatches, in order &rarr;
+          </Link>
+        </div>
       </FadeInUp>
     </section>
   );

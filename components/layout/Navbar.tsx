@@ -10,6 +10,7 @@ import { DONATE_URL } from "@/lib/constants";
 const NAV_LINKS = [
   { href: "/about", label: "About" },
   { href: "/initiatives", label: "Initiatives" },
+  { href: "/dispatches", label: "Dispatches" },
   { href: "/contact", label: "Contact" },
 ];
 
