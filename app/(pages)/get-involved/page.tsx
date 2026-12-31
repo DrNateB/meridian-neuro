@@ -74,7 +74,7 @@ function WaysToGive() {
         <div className="mt-12 text-center">
           <Link
             href={DONATE_URL}
-            className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+            className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-3 text-sm font-semibold text-navy transition-opacity hover:opacity-90"
           >
             Make a Gift
           </Link>
@@ -128,7 +128,7 @@ function PartnershipsSection() {
             </p>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center rounded-full border-2 border-gold px-7 py-3 text-sm font-semibold text-gold transition-colors hover:bg-gold hover:text-white"
+              className="inline-flex items-center justify-center rounded-full border-2 border-gold px-7 py-3 text-sm font-semibold text-gold transition-colors hover:bg-gold hover:text-navy"
             >
               Explore Community Partnership
             </Link>
@@ -160,7 +160,7 @@ function CtaBanner() {
           </Link>
           <Link
             href={DONATE_URL}
-            className="rounded-full bg-gold px-7 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+            className="rounded-full bg-gold px-7 py-3 text-sm font-semibold text-navy transition-opacity hover:opacity-90"
           >
             Donate Now
           </Link>

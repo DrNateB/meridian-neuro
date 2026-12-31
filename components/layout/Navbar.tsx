@@ -86,7 +86,7 @@ export default function Navbar() {
         <div className="hidden md:block">
           <Link
             href={DONATE_URL}
-            className="rounded-full bg-gold px-5 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+            className="rounded-full bg-gold px-5 py-2 text-sm font-semibold text-navy transition-opacity hover:opacity-90"
           >
             Donate
           </Link>
@@ -123,7 +123,7 @@ export default function Navbar() {
             <Link
               href={DONATE_URL}
               onClick={closeMobile}
-              className="mt-2 flex min-h-[44px] items-center justify-center rounded-full bg-gold px-5 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+              className="mt-2 flex min-h-[44px] items-center justify-center rounded-full bg-gold px-5 text-sm font-semibold text-navy transition-opacity hover:opacity-90"
             >
               Donate
             </Link>

@@ -186,7 +186,7 @@ function GrantTracks() {
 
             <Link
               href="/contact"
-              className="mt-8 inline-flex items-center justify-center rounded-full bg-gold px-7 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+              className="mt-8 inline-flex items-center justify-center rounded-full bg-gold px-7 py-3 text-sm font-semibold text-navy transition-opacity hover:opacity-90"
             >
               Apply for Organization Grant
             </Link>
@@ -281,7 +281,7 @@ function CtaSection() {
           </Link>
           <Link
             href={DONATE_URL}
-            className="rounded-full bg-gold px-7 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+            className="rounded-full bg-gold px-7 py-3 text-sm font-semibold text-navy transition-opacity hover:opacity-90"
           >
             Donate to Fund Grants
           </Link>

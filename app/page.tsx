@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { FlaskConical, Globe, HeartHandshake } from "lucide-react";
 import FadeInUp from "@/components/sections/FadeInUp";
@@ -109,7 +110,7 @@ function HeroSection() {
           </Link>
           <Link
             href={DONATE_URL}
-            className="inline-flex items-center justify-center rounded-full bg-gold px-6 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+            className="inline-flex items-center justify-center rounded-full bg-gold px-6 py-3 text-sm font-semibold text-navy transition-opacity hover:opacity-90"
           >
             Support Our Work
           </Link>
@@ -221,7 +222,16 @@ function NarrativeSection() {
 function FirstInitiativeCallout() {
   return (
     <section className="bg-cloud px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl">
+      <FadeInUp className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
+        <Image
+          src="/dispatches/ewuaso-visit.jpg"
+          alt="Dr. Wawira, Emily, and Dr. Brown in front of the Ewuaso Health Center"
+          width={1800}
+          height={1417}
+          sizes="(min-width: 1024px) 540px, calc(100vw - 48px)"
+          className="aspect-[4/3] w-full rounded-2xl object-cover"
+        />
+        <div>
         <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           First Initiative
         </p>
@@ -252,6 +262,7 @@ function FirstInitiativeCallout() {
             Read the dispatches, in order &rarr;
           </Link>
         </div>
+        </div>
       </FadeInUp>
     </section>
   );
@@ -277,7 +288,7 @@ function CtaBanner() {
           </Link>
           <Link
             href={DONATE_URL}
-            className="rounded-full bg-gold px-7 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+            className="rounded-full bg-gold px-7 py-3 text-sm font-semibold text-navy transition-opacity hover:opacity-90"
           >
             Donate
           </Link>
