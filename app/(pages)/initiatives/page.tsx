@@ -184,10 +184,11 @@ function KenyaInitiative() {
             What comes next
           </h3>
           <p className="text-base leading-relaxed text-slate">
-            The next step is advanced mentoring, and we are working out what
-            that could look like for those in the first cohort who want to
-            continue. Our hope is to sponsor more cohorts in Africa as funding
-            allows, and to bring the model to other regions in need.
+            Two things come next: preparing for the next cohort, and advanced
+            mentoring for anyone in the first cohort who wants to continue. We
+            are working out what that mentoring could look like. Our hope is to
+            sponsor more cohorts in Africa as funding allows, and to bring the
+            model to other regions in need.
           </p>
           <Link
             href={DONATE_URL}
