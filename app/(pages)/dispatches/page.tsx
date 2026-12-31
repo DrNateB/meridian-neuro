@@ -14,7 +14,7 @@ import {
 } from "@/lib/dispatches";
 
 export const metadata: Metadata = {
-  title: "Dispatches from Kenya, in Order | Meridian Neuro Foundation",
+  title: "Dispatches from Kenya | Meridian Neuro Foundation",
   description:
     "The story of Meridian's first project, bringing neurotherapy training to Kenya, told in order from the plan to the first training cohort.",
 };
@@ -29,7 +29,7 @@ function PageHeader() {
   return (
     <PhotoHero
       eyebrow="Our work in Kenya"
-      title="Dispatches from Kenya, in order"
+      title="Dispatches from Kenya"
       photo={{
         src: "/dispatches/pumua-centre.jpg",
         alt: "Three people in conversation around a glass table",
