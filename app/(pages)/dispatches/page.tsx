@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import FadeInUp from "@/components/sections/FadeInUp";
 import PhotoHero from "@/components/sections/PhotoHero";
 import QuotePanel from "@/components/sections/QuotePanel";
 import { DONATE_URL } from "@/lib/constants";
@@ -200,7 +199,7 @@ function ReadingOrder() {
 function DispatchesCta() {
   return (
     <section className="bg-cloud px-6 py-20 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl text-center">
+      <div className="mx-auto max-w-3xl text-center">
         <h2 className="text-3xl font-bold text-navy md:text-4xl">
           Help the next cohort begin
         </h2>
@@ -222,7 +221,7 @@ function DispatchesCta() {
             More about our work in Kenya &rarr;
           </Link>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }

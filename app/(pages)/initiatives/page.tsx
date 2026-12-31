@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import FadeInUp from "@/components/sections/FadeInUp";
 import PhotoHero from "@/components/sections/PhotoHero";
 import PosterLightbox from "@/components/sections/PosterLightbox";
 import { DONATE_URL } from "@/lib/constants";
@@ -23,7 +22,7 @@ function PageHeader() {
         width: 1150,
         height: 918,
       }}
-      caption="Monday\u2019s lecture, unexpectedly by Zoom, with Dr. Wawira assisting. Nairobi, May 2026."
+      caption="Monday’s lecture, unexpectedly by Zoom, with Dr. Wawira assisting. Nairobi, May 2026."
     >
       <p className="mt-6 text-lg leading-relaxed text-slate md:text-xl">
         The Meridian Foundation for Neurotherapy brings neurotherapy education,
@@ -66,7 +65,7 @@ function KenyaAtAGlance() {
 function TheVisit() {
   return (
     <section className="bg-white px-6 py-20 md:px-12 md:py-24">
-      <FadeInUp className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
+      <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
         <div>
           <h2 className="mb-6 text-3xl font-bold text-navy md:text-4xl">
             May 2026: the visit
@@ -111,7 +110,7 @@ function TheVisit() {
             USIU-Africa.
           </figcaption>
         </figure>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -134,7 +133,7 @@ const POSTERS = [
 function Workshops() {
   return (
     <section className="bg-cloud px-6 py-20 md:px-12">
-      <FadeInUp className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
+      <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
         <div>
           <h2 className="mb-4 text-3xl font-bold text-navy">
             The public workshops
@@ -174,7 +173,7 @@ function Workshops() {
             </figure>
           ))}
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -182,7 +181,7 @@ function Workshops() {
 function CohortAndNext() {
   return (
     <section className="bg-white px-6 py-20 md:px-12 md:py-24">
-      <FadeInUp className="mx-auto grid max-w-6xl gap-14 lg:grid-cols-2 lg:gap-16">
+      <div className="mx-auto grid max-w-6xl gap-14 lg:grid-cols-2 lg:gap-16">
         <div>
           <h2 className="mb-6 text-balance text-3xl font-bold text-navy">
             Fall 2026: the first clinician training cohort
@@ -222,7 +221,7 @@ function CohortAndNext() {
             Support this work
           </Link>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -230,7 +229,7 @@ function CohortAndNext() {
 function DispatchesInvite() {
   return (
     <section className="bg-cloud px-6 py-20 md:px-12">
-      <FadeInUp className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
+      <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
         <Image
           src="/dispatches/ewuaso-visit.jpg"
           alt="Three people standing in front of the Ewuaso Health Center"
@@ -268,7 +267,7 @@ function DispatchesInvite() {
             .
           </p>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -276,7 +275,7 @@ function DispatchesInvite() {
 function InitiativesCta() {
   return (
     <section className="bg-white px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl text-center">
+      <div className="mx-auto max-w-3xl text-center">
         <h2 className="text-3xl font-bold text-navy md:text-4xl">
           Interested in partnership or research collaboration?
         </h2>
@@ -292,7 +291,7 @@ function InitiativesCta() {
         >
           Get in touch &rarr;
         </Link>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
