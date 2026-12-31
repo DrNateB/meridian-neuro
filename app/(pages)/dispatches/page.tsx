@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import FadeInUp from "@/components/sections/FadeInUp";
 import { DONATE_URL } from "@/lib/constants";
@@ -8,6 +9,7 @@ import {
   dispatchUrl,
   formatDispatchDate,
   type Dispatch,
+  type DispatchImage,
 } from "@/lib/dispatches";
 
 export const metadata: Metadata = {
@@ -48,9 +50,41 @@ function PageHeader() {
   );
 }
 
+// Upright pictures are held to this height so they don't fill the screen.
+const MAX_PICTURE_HEIGHT = 560;
+
+function Picture({ image }: { image: DispatchImage }) {
+  const maxWidth = Math.min(
+    768,
+    Math.round((MAX_PICTURE_HEIGHT * image.width) / image.height),
+  );
+  return (
+    <figure style={{ maxWidth }}>
+      <Image
+        src={`/dispatches/${image.file}`}
+        alt={image.alt}
+        width={image.width}
+        height={image.height}
+        sizes={`(min-width: 816px) ${maxWidth}px, calc(100vw - 48px)`}
+        className="h-auto w-full rounded-xl"
+      />
+      {image.caption ? (
+        <figcaption className="mt-3 text-sm leading-relaxed text-slate">
+          {image.caption}
+        </figcaption>
+      ) : null}
+    </figure>
+  );
+}
+
 function DispatchItem({ post }: { post: Dispatch }) {
   return (
-    <li className="py-8">
+    <li className="py-12">
+      {post.image ? (
+        <div className="mb-6">
+          <Picture image={post.image} />
+        </div>
+      ) : null}
       <p className="text-sm text-slate">
         {post.label ? (
           <span className="font-semibold text-teal">
@@ -82,6 +116,13 @@ function DispatchItem({ post }: { post: Dispatch }) {
       >
         Read the full post &rarr;
       </a>
+      {[post.detail, ...(post.cards ?? [])].map((image) =>
+        image ? (
+          <div key={image.file} className="mt-6">
+            <Picture image={image} />
+          </div>
+        ) : null,
+      )}
     </li>
   );
 }
