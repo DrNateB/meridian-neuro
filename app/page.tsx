@@ -108,7 +108,7 @@ function HeroSection() {
             Our Mission
           </Link>
           <Link
-            href="/contact"
+            href={DONATE_URL}
             className="inline-flex items-center justify-center rounded-full bg-gold px-6 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
           >
             Support Our Work
