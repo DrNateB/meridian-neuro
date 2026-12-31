@@ -37,7 +37,7 @@ function HeroSection() {
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-teal-light">
             501(c)(3) Nonprofit Organization
           </p>
-          <h1 className="text-4xl font-extrabold leading-tight text-white md:text-5xl xl:text-6xl">
+          <h1 className="text-4xl font-extrabold leading-tight text-white md:text-5xl lg:text-[2.6rem] xl:text-5xl 2xl:text-6xl">
             Anchored in evidence.
             <br />
             Global in reach.
