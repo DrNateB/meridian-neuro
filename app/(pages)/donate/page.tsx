@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronDown, FlaskConical, Globe, HeartHandshake } from "lucide-react";
-import FadeInUp from "@/components/sections/FadeInUp";
 import PhotoHero from "@/components/sections/PhotoHero";
 import YearEndLine from "@/components/sections/YearEndLine";
 import { STRIPE_DONATION_URL } from "@/lib/constants";
@@ -67,7 +66,8 @@ function PageHero() {
           amount. Your gift is made once and does not repeat.
         </p>
         <p className="mt-3 max-w-md text-sm leading-relaxed text-slate">
-          Meridian is a 501(c)(3) nonprofit, EIN 41-2819471.
+          Meridian is a 501(c)(3) nonprofit,{" "}
+          <span className="whitespace-nowrap">EIN 41-2819471</span>.
         </p>
       </div>
     </PhotoHero>
@@ -77,7 +77,7 @@ function PageHero() {
 function KenyaStory() {
   return (
     <section className="bg-white px-6 py-20 md:px-12 md:py-24">
-      <FadeInUp className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
+      <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
         <Image
           src="/dispatches/zoom-lecture.jpg"
           alt="Dr. Brown teaching at a laptop, with Dr. Wawira seated beside him"
@@ -104,7 +104,7 @@ function KenyaStory() {
             Read the dispatches from Kenya &rarr;
           </Link>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -112,7 +112,7 @@ function KenyaStory() {
 function WhatYourGiftDoes() {
   return (
     <section className="bg-cloud px-6 py-20 md:px-12">
-      <FadeInUp className="mx-auto max-w-6xl">
+      <div className="mx-auto max-w-6xl">
         <h2 className="mb-10 text-3xl font-bold text-navy md:text-4xl">
           What your gift supports
         </h2>
@@ -125,7 +125,7 @@ function WhatYourGiftDoes() {
             </div>
           ))}
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -133,7 +133,7 @@ function WhatYourGiftDoes() {
 function WhatYouReceive() {
   return (
     <section className="bg-white px-6 pt-20 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl">
+      <div className="mx-auto max-w-3xl">
         <h2 className="mb-4 text-3xl font-bold text-navy md:text-4xl">
           What you will receive
         </h2>
@@ -167,7 +167,7 @@ function WhatYouReceive() {
             ))}
           </dl>
         </details>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -175,7 +175,7 @@ function WhatYouReceive() {
 function HowToGive() {
   return (
     <section className="bg-white px-6 py-20 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl text-center">
+      <div className="mx-auto max-w-3xl text-center">
         <h2 className="mb-6 text-3xl font-bold text-navy md:text-4xl">
           Ready to give?
         </h2>
@@ -196,7 +196,7 @@ function HowToGive() {
           41-2819471. All contributions are tax-deductible to the extent allowed
           by law.
         </p>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
