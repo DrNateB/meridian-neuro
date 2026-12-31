@@ -206,12 +206,6 @@ function PartnerCTA() {
           >
             Start a Conversation
           </Link>
-          <Link
-            href="/grants"
-            className="rounded-full border-2 border-white px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-teal"
-          >
-            View Grant Programs
-          </Link>
         </div>
       </div>
     </section>

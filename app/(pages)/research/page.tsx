@@ -176,12 +176,6 @@ function PartnerCTA() {
           >
             Get In Touch
           </Link>
-          <Link
-            href="/grants"
-            className="rounded-full border-2 border-white px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-navy"
-          >
-            Learn About Grants
-          </Link>
         </div>
       </div>
     </section>
