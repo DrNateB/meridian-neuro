@@ -5,7 +5,7 @@ type PhotoHeroProps = {
   eyebrow: string;
   title: string;
   photo: { src: string; alt: string; width: number; height: number };
-  caption: string;
+  caption?: string;
   children: ReactNode;
 };
 
@@ -39,9 +39,11 @@ export default function PhotoHero({
             className="aspect-[4/3] w-full rounded-2xl object-cover shadow-lg shadow-navy/10"
             priority
           />
-          <figcaption className="mt-3 text-sm leading-relaxed text-slate">
-            {caption}
-          </figcaption>
+          {caption ? (
+            <figcaption className="mt-3 text-sm leading-relaxed text-slate">
+              {caption}
+            </figcaption>
+          ) : null}
         </figure>
       </div>
     </section>

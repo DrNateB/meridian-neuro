@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { CheckCircle2 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import FadeInUp from "@/components/sections/FadeInUp";
 
 export const metadata: Metadata = {
   title: "Research & Standards | Meridian Neuro Foundation",
@@ -37,7 +36,7 @@ const METHODOLOGY_ITEMS = [
 /* ─── Page Hero ─── */
 function PageHero() {
   return (
-    <section className="bg-cloud px-6 pb-20 pt-32 md:px-12">
+    <section className="bg-cloud px-6 pb-16 pt-12 md:px-12 md:pb-20 md:pt-16">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 md:grid-cols-2">
         <div>
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
@@ -70,7 +69,7 @@ function PageHero() {
 function FocusAreas() {
   return (
     <section className="bg-white px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl">
         <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           Research Priorities
         </p>
@@ -81,7 +80,7 @@ function FocusAreas() {
         <div className="space-y-0">
           {FOCUS_AREAS.map((area, i) => (
             <div key={area.number}>
-              <FadeInUp delay={i * 0.08}>
+              <div>
                 <div className="flex flex-col gap-6 py-8 md:flex-row md:items-start">
                   <div className="w-24 shrink-0">
                     <p className="text-6xl font-extrabold text-gold">
@@ -97,14 +96,14 @@ function FocusAreas() {
                     </p>
                   </div>
                 </div>
-              </FadeInUp>
+              </div>
               {i < FOCUS_AREAS.length - 1 && (
                 <div className="border-b border-slate/10" />
               )}
             </div>
           ))}
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -113,7 +112,7 @@ function FocusAreas() {
 function Methodology() {
   return (
     <section className="bg-cloud px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto grid max-w-7xl gap-12 md:grid-cols-2">
+      <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-2">
         {/* Left: Our Approach */}
         <div>
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
@@ -150,7 +149,7 @@ function Methodology() {
             credibility. Our research changes that.
           </blockquote>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -159,7 +158,7 @@ function Methodology() {
 function PartnerCTA() {
   return (
     <section className="bg-navy px-6 py-20 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl text-center">
+      <div className="mx-auto max-w-3xl text-center">
         <h2 className="text-3xl font-bold text-white md:text-4xl">
           Interested in research collaboration?
         </h2>
@@ -184,7 +183,7 @@ function PartnerCTA() {
             Learn About Grants
           </Link>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
