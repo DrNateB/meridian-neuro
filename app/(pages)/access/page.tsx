@@ -22,7 +22,7 @@ const TARGET_POPULATIONS = [
   {
     icon: DollarSign,
     title: "Low-Income Individuals",
-    body: "Financial barriers are removed through our grant programs and subsidized partnerships.",
+    body: "Financial barriers are removed through our subsidized partnerships. Our grant programs are in development.",
   },
   {
     icon: Globe,
