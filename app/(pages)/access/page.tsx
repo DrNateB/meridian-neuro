@@ -6,7 +6,6 @@ import {
   Globe,
   Building2,
 } from "lucide-react";
-import FadeInUp from "@/components/sections/FadeInUp";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -54,7 +53,7 @@ const WHAT_YOU_BRING = [
 /* ─── Page Hero ─── */
 function PageHero() {
   return (
-    <section className="bg-cloud px-6 pb-20 pt-32 md:px-12">
+    <section className="bg-cloud px-6 pb-16 pt-12 md:px-12 md:pb-20 md:pt-16">
       <div className="mx-auto max-w-7xl">
         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           Global Access
@@ -76,7 +75,7 @@ function PageHero() {
 function TheProblem() {
   return (
     <section className="bg-white px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl">
         <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           The Challenge
         </p>
@@ -107,7 +106,7 @@ function TheProblem() {
             </div>
           </div>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -116,7 +115,7 @@ function TheProblem() {
 function PartnershipModel() {
   return (
     <section className="bg-cloud px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl">
         <p className="mb-3 text-center text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           How We Work
         </p>
@@ -154,7 +153,7 @@ function PartnershipModel() {
             </div>
           </div>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -163,7 +162,7 @@ function PartnershipModel() {
 function WhoWeServe() {
   return (
     <section className="bg-white px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl">
         <p className="mb-3 text-center text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           Target Populations
         </p>
@@ -171,8 +170,8 @@ function WhoWeServe() {
           Reaching those who need care most.
         </h2>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-          {TARGET_POPULATIONS.map((pop, i) => (
-            <FadeInUp key={pop.title} delay={i * 0.08}>
+          {TARGET_POPULATIONS.map((pop) => (
+            <div key={pop.title}>
               <div className="rounded-2xl border border-slate/10 p-6 transition-shadow hover:shadow-md">
                 <pop.icon className="mb-4 h-7 w-7 text-teal" />
                 <h3 className="mb-2 text-lg font-bold text-navy">
@@ -180,10 +179,10 @@ function WhoWeServe() {
                 </h3>
                 <p className="text-sm leading-relaxed text-slate">{pop.body}</p>
               </div>
-            </FadeInUp>
+            </div>
           ))}
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -192,7 +191,7 @@ function WhoWeServe() {
 function PartnerCTA() {
   return (
     <section className="bg-teal px-6 py-20 text-center md:px-12">
-      <FadeInUp className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl">
         <h2 className="text-3xl font-bold text-white md:text-4xl">
           Ready to bring neurotherapy to your community?
         </h2>
@@ -214,7 +213,7 @@ function PartnerCTA() {
             View Grant Programs
           </Link>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }

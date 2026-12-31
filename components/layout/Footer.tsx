@@ -10,6 +10,7 @@ const QUICK_LINKS = [
   { href: "/initiatives", label: "Initiatives" },
   { href: "/dispatches", label: "Dispatches" },
   { href: "/contact", label: "Contact" },
+  { href: "/donate", label: "Donate" },
 ];
 
 export default function Footer() {
@@ -89,10 +90,10 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-white/10">
         <div className="mx-auto max-w-7xl px-6 py-5 md:px-12">
-          <p className="text-center text-xs text-white/50">
+          <p className="text-center text-xs text-white/70">
             &copy; {new Date().getFullYear()} Meridian Neuro Foundation
           </p>
-          <p className="mt-1 text-center text-xs text-white/50">
+          <p className="mt-1 text-center text-xs text-white/70">
             Meridian Foundation for Neurotherapy, operating as Meridian Neuro
             Foundation &middot; 501(c)(3) Nonprofit &middot; EIN: 41-2819471
           </p>

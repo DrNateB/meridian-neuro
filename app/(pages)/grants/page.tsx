@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { User, Building2, CheckCircle2 } from "lucide-react";
-import FadeInUp from "@/components/sections/FadeInUp";
 import { DONATE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -12,7 +11,7 @@ export const metadata: Metadata = {
 /* ─── Page Hero ─── */
 function PageHero() {
   return (
-    <section className="bg-cloud px-6 pb-20 pt-32 md:px-12">
+    <section className="bg-cloud px-6 pb-16 pt-12 md:px-12 md:pb-20 md:pt-16">
       <div className="mx-auto max-w-7xl">
         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           Grant Programs
@@ -33,7 +32,7 @@ function PageHero() {
 function GrantTracks() {
   return (
     <section className="bg-white px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl">
         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           Who We Fund
         </p>
@@ -192,7 +191,7 @@ function GrantTracks() {
             </Link>
           </div>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -219,7 +218,7 @@ function ApplicationProcess() {
 
   return (
     <section className="bg-cloud px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl">
         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           How It Works
         </p>
@@ -233,8 +232,8 @@ function ApplicationProcess() {
         </p>
 
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
-          {steps.map((step, i) => (
-            <FadeInUp key={step.number} delay={i * 0.1}>
+          {steps.map((step) => (
+            <div key={step.number}>
               <div>
                 <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-teal text-lg font-bold text-white">
                   {step.number}
@@ -246,7 +245,7 @@ function ApplicationProcess() {
                   {step.body}
                 </p>
               </div>
-            </FadeInUp>
+            </div>
           ))}
         </div>
 
@@ -254,7 +253,7 @@ function ApplicationProcess() {
           Your financial situation should not determine whether you get the help
           you need.
         </p>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -263,7 +262,7 @@ function ApplicationProcess() {
 function CtaSection() {
   return (
     <section className="bg-navy px-6 py-20 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl text-center">
+      <div className="mx-auto max-w-3xl text-center">
         <h2 className="text-3xl font-bold text-white md:text-4xl">
           Ready to apply or learn more?
         </h2>
@@ -286,7 +285,7 @@ function CtaSection() {
             Donate to Fund Grants
           </Link>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }

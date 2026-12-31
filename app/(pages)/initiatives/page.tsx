@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import KenyaFacts from "@/components/sections/KenyaFacts";
 import PhotoHero from "@/components/sections/PhotoHero";
 import PosterLightbox from "@/components/sections/PosterLightbox";
 import { DONATE_URL } from "@/lib/constants";
@@ -31,34 +32,6 @@ function PageHeader() {
         neurotherapy may be able to provide to those in need in their regions.
       </p>
     </PhotoHero>
-  );
-}
-
-const FACTS = [
-  { value: "180+", label: "people signed in on the first day of public workshops" },
-  { value: "5", label: "people in the first clinician training cohort" },
-  { value: "Free", label: "to everyone in the cohort, because Meridian sponsored it" },
-];
-
-function KenyaAtAGlance() {
-  return (
-    <section className="bg-navy px-6 py-14 md:px-12 md:py-16">
-      <div className="mx-auto max-w-6xl">
-        <h2 className="text-balance text-3xl font-bold text-white md:text-4xl">
-          A week in Nairobi, and a first clinician training cohort
-        </h2>
-        <dl className="mt-10 grid gap-8 md:grid-cols-3 md:gap-12">
-          {FACTS.map((fact) => (
-            <div key={fact.label} className="flex flex-col">
-              <dt className="order-2 mt-1 max-w-xs text-base leading-relaxed text-white/80">
-                {fact.label}
-              </dt>
-              <dd className="text-5xl font-extrabold text-gold">{fact.value}</dd>
-            </div>
-          ))}
-        </dl>
-      </div>
-    </section>
   );
 }
 
@@ -300,7 +273,7 @@ export default function InitiativesPage() {
   return (
     <>
       <PageHeader />
-      <KenyaAtAGlance />
+      <KenyaFacts heading="A week in Nairobi, and a first clinician training cohort" />
       <TheVisit />
       <Workshops />
       <CohortAndNext />

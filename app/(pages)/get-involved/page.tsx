@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import FadeInUp from "@/components/sections/FadeInUp";
 import { DONATE_URL } from "@/lib/constants";
 import { LEVELS } from "@/lib/giving";
 
@@ -12,7 +11,7 @@ export const metadata: Metadata = {
 /* ─── Page Hero ─── */
 function PageHero() {
   return (
-    <section className="bg-cloud px-6 pb-20 pt-32 md:px-12">
+    <section className="bg-cloud px-6 pb-16 pt-12 md:px-12 md:pb-20 md:pt-16">
       <div className="mx-auto max-w-7xl">
         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           Get Involved
@@ -34,7 +33,7 @@ function PageHero() {
 function WaysToGive() {
   return (
     <section className="bg-white px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl">
         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           Donate
         </p>
@@ -50,7 +49,7 @@ function WaysToGive() {
 
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {LEVELS.map((level, i) => (
-            <FadeInUp key={level.name} delay={i * 0.08}>
+            <div key={level.name}>
               <div className={`relative rounded-2xl border p-6 transition-all hover:shadow-md ${
                 i === 4 ? 'border-teal border-2 overflow-visible' : 'border-slate/10 hover:border-teal/40'
               }`}>
@@ -60,14 +59,14 @@ function WaysToGive() {
                   </span>
                 )}
                 <h3 className="text-lg font-bold text-navy">{level.name}</h3>
-                <p className="mt-1 text-xl font-extrabold text-gold">
+                <p className="mt-1 text-xl font-extrabold text-navy">
                   {level.amount}
                 </p>
                 <p className="mt-3 text-sm leading-relaxed text-slate">
                   {level.body}
                 </p>
               </div>
-            </FadeInUp>
+            </div>
           ))}
         </div>
 
@@ -79,7 +78,7 @@ function WaysToGive() {
             Make a Gift
           </Link>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -88,7 +87,7 @@ function WaysToGive() {
 function PartnershipsSection() {
   return (
     <section className="bg-cloud px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2">
           {/* Research Partners */}
           <div>
@@ -114,7 +113,7 @@ function PartnershipsSection() {
 
           {/* Community Partners */}
           <div>
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-gold">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
               Community Partners
             </p>
             <h3 className="mb-4 text-3xl font-bold text-navy">
@@ -128,13 +127,13 @@ function PartnershipsSection() {
             </p>
             <Link
               href="/contact"
-              className="inline-flex items-center justify-center rounded-full border-2 border-gold px-7 py-3 text-sm font-semibold text-gold transition-colors hover:bg-gold hover:text-navy"
+              className="inline-flex items-center justify-center rounded-full border-2 border-gold px-7 py-3 text-sm font-semibold text-navy transition-colors hover:bg-gold hover:text-navy"
             >
               Explore Community Partnership
             </Link>
           </div>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -143,7 +142,7 @@ function PartnershipsSection() {
 function CtaBanner() {
   return (
     <section className="bg-teal px-6 py-20 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl text-center">
+      <div className="mx-auto max-w-3xl text-center">
         <h2 className="text-3xl font-bold text-white md:text-4xl">
           Ready to make an impact?
         </h2>
@@ -165,7 +164,7 @@ function CtaBanner() {
             Donate Now
           </Link>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }

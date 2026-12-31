@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { FlaskConical, Globe, HeartHandshake } from "lucide-react";
-import FadeInUp from "@/components/sections/FadeInUp";
-import ScrollIndicator from "@/components/sections/ScrollIndicator";
+import KenyaFacts from "@/components/sections/KenyaFacts";
 import { DONATE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -30,143 +29,78 @@ const PILLARS = [
   },
 ];
 
-const CREDIBILITY_ITEMS = [
-  { value: "501(c)(3)", label: "Independent nonprofit organization" },
-  { value: "Global", label: "Research and program reach" },
-  { value: "Founded 2026", label: "Building what the field needs now" },
-];
-
-function MeridianLines() {
-  return (
-    <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-      <svg
-        className="absolute inset-0 h-full w-full"
-        viewBox="0 0 1200 900"
-        preserveAspectRatio="none"
-        fill="none"
-      >
-        <path
-          d="M200 0 C220 200, 180 400, 210 600 C230 750, 190 850, 200 900"
-          stroke="#2C7A7B"
-          strokeWidth="1.5"
-          opacity="0.06"
-        />
-        <path
-          d="M500 0 C480 250, 520 450, 490 650 C470 780, 510 860, 500 900"
-          stroke="#2C7A7B"
-          strokeWidth="1.5"
-          opacity="0.06"
-        />
-        <path
-          d="M800 0 C830 180, 770 380, 810 580 C840 720, 780 840, 800 900"
-          stroke="#2C7A7B"
-          strokeWidth="1.5"
-          opacity="0.06"
-        />
-        <path
-          d="M1050 0 C1020 220, 1080 420, 1040 620 C1010 760, 1060 850, 1050 900"
-          stroke="#2C7A7B"
-          strokeWidth="1.5"
-          opacity="0.06"
-        />
-      </svg>
-    </div>
-  );
-}
-
 function HeroSection() {
   return (
-    <section
-      className="relative flex min-h-screen items-center justify-center px-6 pb-24 pt-32 md:px-12"
-      style={{
-        backgroundImage: "url(/hero-home.jpg)",
-        backgroundAttachment: "fixed",
-        backgroundPosition: "center",
-        backgroundSize: "cover",
-      }}
-    >
-      <div className="absolute inset-0 bg-navy/70" />
-      <MeridianLines />
-      <div className="relative z-10 mx-auto max-w-3xl text-center">
-        <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-teal-light">
-          501(c)(3) Nonprofit Organization
-        </p>
-        <h1 className="text-4xl font-extrabold leading-tight text-white md:text-5xl lg:text-7xl">
-          Anchored in evidence.
-          <br />
-          Global in reach.
-        </h1>
-        <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/80 md:text-xl">
-          The Meridian Foundation for Neurotherapy advances neurotherapy through
-          rigorous research, practitioner training, and expanded access to
-          evidence-based care for underserved communities worldwide.
-        </p>
-        <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <Link
-            href="/about"
-            className="inline-flex items-center justify-center rounded-full border-2 border-white px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-navy"
-          >
-            Our Mission
-          </Link>
-          <Link
-            href={DONATE_URL}
-            className="inline-flex items-center justify-center rounded-full bg-gold px-6 py-3 text-sm font-semibold text-navy transition-opacity hover:opacity-90"
-          >
-            Support Our Work
-          </Link>
+    <section className="bg-navy">
+      <div className="mx-auto grid max-w-[100rem] lg:min-h-[640px] lg:grid-cols-[1.1fr_1fr]">
+        <div className="flex flex-col justify-center px-6 py-16 md:px-12 md:py-20 xl:pl-24">
+          <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-teal-light">
+            501(c)(3) Nonprofit Organization
+          </p>
+          <h1 className="text-4xl font-extrabold leading-tight text-white md:text-5xl xl:text-6xl">
+            Anchored in evidence.
+            <br />
+            Global in reach.
+          </h1>
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">
+            The Meridian Foundation for Neurotherapy advances neurotherapy
+            through rigorous research, practitioner training, and expanded
+            access to evidence-based care for underserved communities worldwide.
+          </p>
+          <div className="mt-10 flex flex-wrap gap-4">
+            <Link
+              href={DONATE_URL}
+              className="inline-flex min-h-[48px] items-center rounded-full bg-gold px-7 text-base font-semibold text-navy transition-opacity hover:opacity-90"
+            >
+              Support Our Work
+            </Link>
+            <Link
+              href="/about"
+              className="inline-flex min-h-[48px] items-center rounded-full border-2 border-white px-7 text-base font-semibold text-white transition-colors hover:bg-white hover:text-navy"
+            >
+              Our Mission
+            </Link>
+          </div>
+        </div>
+        <div className="relative min-h-[320px] md:min-h-[440px]">
+          <Image
+            src="/hero-research.jpg"
+            alt="A practitioner fitting a brainwave sensor on a client’s head"
+            fill
+            priority
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="object-cover object-[60%_center]"
+          />
         </div>
       </div>
-
-      <ScrollIndicator />
-    </section>
-  );
-}
-
-function CredibilityBar() {
-  return (
-    <section className="bg-navy px-6 py-14 md:px-12">
-      <FadeInUp className="mx-auto max-w-4xl">
-        <div className="grid grid-cols-1 gap-8 sm:grid-cols-3">
-          {CREDIBILITY_ITEMS.map((item) => (
-            <div key={item.value} className="text-center">
-              <p className="text-3xl font-extrabold text-gold md:text-4xl">
-                {item.value}
-              </p>
-              <p className="mt-2 text-sm text-white/70">{item.label}</p>
-            </div>
-          ))}
-        </div>
-      </FadeInUp>
     </section>
   );
 }
 
 function PillarsSection() {
   return (
-    <section className="bg-white px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-7xl">
-        <p className="mb-3 text-center text-xs font-semibold uppercase tracking-[0.2em] text-teal">
+    <section className="bg-white px-6 py-20 md:px-12 md:py-24">
+      <div className="mx-auto max-w-6xl">
+        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
           What We Do
         </p>
-        <h2 className="mx-auto mb-14 max-w-2xl text-center text-4xl font-bold text-navy">
+        <h2 className="mb-12 max-w-2xl text-3xl font-bold text-navy md:text-4xl">
           Three purposes. One foundation.
         </h2>
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
-          {PILLARS.map((pillar, i) => (
-            <FadeInUp key={pillar.title} delay={i * 0.1}>
-              <div className="rounded-2xl border border-slate/10 border-t-4 border-t-teal bg-cloud p-8">
-                <pillar.icon className="mb-5 h-8 w-8 text-teal" />
-                <h3 className="mb-3 text-xl font-bold text-navy">
-                  {pillar.title}
-                </h3>
-                <p className="text-sm leading-relaxed text-slate">
-                  {pillar.body}
-                </p>
-              </div>
-            </FadeInUp>
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-3 md:gap-12">
+          {PILLARS.map((pillar) => (
+            <div key={pillar.title}>
+              <pillar.icon className="mb-4 h-8 w-8 text-teal" aria-hidden="true" />
+              <h3 className="mb-3 text-xl font-bold text-navy">
+                {pillar.title}
+              </h3>
+              <p className="text-base leading-relaxed text-slate">
+                {pillar.body}
+              </p>
+            </div>
           ))}
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -174,9 +108,17 @@ function PillarsSection() {
 function PullQuoteSection() {
   return (
     <section className="bg-cloud px-6 py-20 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl">
-        <blockquote className="border-l-4 border-teal pl-8">
-          <p className="text-xl leading-relaxed text-navy/80 md:text-2xl">
+      <div className="mx-auto grid max-w-5xl items-center gap-8 md:grid-cols-[13rem_1fr] md:gap-12">
+        <Image
+          src="/drnathan.jpg"
+          alt="Dr. Nathan Brown"
+          width={471}
+          height={473}
+          sizes="208px"
+          className="h-32 w-32 rounded-2xl object-cover md:h-52 md:w-52"
+        />
+        <blockquote>
+          <p className="text-xl leading-relaxed text-navy md:text-2xl md:leading-relaxed">
             &ldquo;Neurotherapy has demonstrated real clinical value. The
             field&rsquo;s problem isn&rsquo;t the science&nbsp;&mdash; it&rsquo;s
             that the awareness of these tools and the infrastructure to support it
@@ -188,33 +130,7 @@ function PullQuoteSection() {
             Neurotherapy
           </cite>
         </blockquote>
-      </FadeInUp>
-    </section>
-  );
-}
-
-function NarrativeSection() {
-  return (
-    <section className="bg-white px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl">
-        <h2 className="mb-6 text-3xl font-bold text-navy md:text-4xl">
-          Precision and compassion working together.
-        </h2>
-        <p className="mb-5 text-base leading-relaxed text-slate">
-          Neurotherapy is at an inflection point. The clinical evidence is
-          compelling, and the field&rsquo;s next step is building the shared
-          foundation to support scaled delivery&nbsp;&mdash; standardized
-          protocols, normative databases, and the training infrastructure to carry
-          evidence-based care into communities that have gone without it for too
-          long.
-        </p>
-        <p className="text-base leading-relaxed text-slate">
-          Meridian Foundation For Neurotherapy was created to accelerate that
-          work. We advance the science, support the practitioners, and champion
-          the field&nbsp;&mdash; so that neurotherapy reaches everyone who can
-          benefit from it.
-        </p>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -222,7 +138,7 @@ function NarrativeSection() {
 function FirstInitiativeCallout() {
   return (
     <section className="bg-cloud px-6 py-24 md:px-12">
-      <FadeInUp className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
+      <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
         <Image
           src="/dispatches/ewuaso-visit.jpg"
           alt="Dr. Wawira, Emily, and Dr. Brown in front of the Ewuaso Health Center"
@@ -263,7 +179,7 @@ function FirstInitiativeCallout() {
           </Link>
         </div>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -271,7 +187,7 @@ function FirstInitiativeCallout() {
 function CtaBanner() {
   return (
     <section className="bg-teal px-6 py-20 md:px-12">
-      <FadeInUp className="mx-auto max-w-3xl text-center">
+      <div className="mx-auto max-w-3xl text-center">
         <h2 className="text-3xl font-bold text-white md:text-4xl">
           Ready to advance neurotherapy?
         </h2>
@@ -293,7 +209,7 @@ function CtaBanner() {
             Donate
           </Link>
         </div>
-      </FadeInUp>
+      </div>
     </section>
   );
 }
@@ -302,11 +218,10 @@ export default function Home() {
   return (
     <>
       <HeroSection />
-      <CredibilityBar />
+      <FirstInitiativeCallout />
+      <KenyaFacts heading="What has happened so far" />
       <PillarsSection />
       <PullQuoteSection />
-      <NarrativeSection />
-      <FirstInitiativeCallout />
       <CtaBanner />
     </>
   );
