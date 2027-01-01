@@ -53,11 +53,12 @@ function PageHero() {
         </div>
         <div className="flex justify-center">
           <Image
-            src="/hero-research.jpg"
-            alt="Neurotherapy research in practice"
-            width={600}
-            height={400}
-            className="rounded-2xl object-cover shadow-lg"
+            src="/dispatches/zoom-lecture.jpg"
+            alt="Dr. Brown teaching at a laptop, with Dr. Wawira seated beside him"
+            width={1150}
+            height={918}
+            sizes="(min-width: 768px) 560px, calc(100vw - 48px)"
+            className="aspect-[4/3] w-full rounded-2xl object-cover shadow-lg"
           />
         </div>
       </div>

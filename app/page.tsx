@@ -64,12 +64,12 @@ function HeroSection() {
         </div>
         <div className="relative min-h-[320px] md:min-h-[440px]">
           <Image
-            src="/hero-research.jpg"
-            alt="A practitioner fitting a brainwave sensor on a client’s head"
+            src="/dispatches/ewuaso-visit.jpg"
+            alt="Dr. Wawira, Emily, and Dr. Brown in front of the Ewuaso Health Center in Kenya"
             fill
             priority
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover object-[60%_center]"
+            className="object-cover object-center"
           />
         </div>
       </div>
@@ -140,10 +140,10 @@ function FirstInitiativeCallout() {
     <section className="bg-cloud px-6 py-24 md:px-12">
       <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
         <Image
-          src="/dispatches/ewuaso-visit.jpg"
-          alt="Dr. Wawira, Emily, and Dr. Brown in front of the Ewuaso Health Center"
-          width={1800}
-          height={1417}
+          src="/dispatches/zoom-lecture.jpg"
+          alt="Dr. Brown teaching at a laptop, with Dr. Wawira seated beside him"
+          width={1150}
+          height={918}
           sizes="(min-width: 1024px) 540px, calc(100vw - 48px)"
           className="aspect-[4/3] w-full rounded-2xl object-cover"
         />
