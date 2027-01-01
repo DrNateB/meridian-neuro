@@ -22,7 +22,7 @@ const TARGET_POPULATIONS = [
   {
     icon: DollarSign,
     title: "Low-Income Individuals",
-    body: "Financial barriers are removed through our grant programs and subsidized partnerships.",
+    body: "Financial barriers are removed through our subsidized partnerships. Our grant programs are in development.",
   },
   {
     icon: Globe,
@@ -205,12 +205,6 @@ function PartnerCTA() {
             className="rounded-full bg-white px-7 py-3 text-sm font-semibold text-teal transition-opacity hover:opacity-90"
           >
             Start a Conversation
-          </Link>
-          <Link
-            href="/grants"
-            className="rounded-full border-2 border-white px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-teal"
-          >
-            View Grant Programs
           </Link>
         </div>
       </div>

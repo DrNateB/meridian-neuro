@@ -8,7 +8,7 @@ export const LEVELS = [
   {
     name: "Prime Meridian Circle",
     amount: "$50,000–$99,999",
-    body: "Named research or grant fund options with bi-annual strategic updates and recognition in annual report.",
+    body: "Named research fund options with bi-annual strategic updates and recognition in annual report. Named grant funds are in development.",
   },
   {
     name: "Navigator's Circle",

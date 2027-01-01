@@ -53,11 +53,12 @@ function PageHero() {
         </div>
         <div className="flex justify-center">
           <Image
-            src="/hero-research.jpg"
-            alt="Neurotherapy research in practice"
-            width={600}
-            height={400}
-            className="rounded-2xl object-cover shadow-lg"
+            src="/dispatches/zoom-lecture.jpg"
+            alt="Dr. Brown teaching at a laptop, with Dr. Wawira seated beside him"
+            width={1150}
+            height={918}
+            sizes="(min-width: 768px) 560px, calc(100vw - 48px)"
+            className="aspect-[4/3] w-full rounded-2xl object-cover shadow-lg"
           />
         </div>
       </div>
@@ -175,12 +176,6 @@ function PartnerCTA() {
             className="rounded-full bg-white px-7 py-3 text-sm font-semibold text-teal transition-opacity hover:opacity-90"
           >
             Get In Touch
-          </Link>
-          <Link
-            href="/grants"
-            className="rounded-full border-2 border-white px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-navy"
-          >
-            Learn About Grants
           </Link>
         </div>
       </div>
